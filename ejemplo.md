@@ -5,3 +5,5 @@
 - Corea del Sur
 - Paraguay
 - EEUU
+- Nueva Zelanda
+- Republica Chequia
