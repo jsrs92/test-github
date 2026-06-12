@@ -4,3 +4,4 @@
 - Japón
 - Corea del Sur
 - Paraguay
+- EEUU
